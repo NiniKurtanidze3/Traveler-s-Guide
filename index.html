@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Traveler's Guide</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/reset.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header id="header">
+  <a class="logo" href="./index.html">🌍 Traveler's Guide</a>
+  <nav id="navMenu" class="nav-menu">
+    <ul>
+        <li><a href="./index.html" class="nav-link">Home</a></li>
+        <li><a href="./about.html" class="nav-link">About</a></li>
+        <li><a href="./contact.html" class="nav-link">Contact</a></li>
+        <li><button id="mode-toggle" aria-label="Toggle Dark/Light Mode"><span id="icon">🌞</span></button></li>
+    </ul>
+  </nav>
+  <button id="burgerMenu" aria-label="Toggle Navigation">☰</button>
+</header>
+
+<main>
+  <section id="countryListSection">
+    <div class="search-wrapper">
+        <input type="text" id="searchInput" placeholder="Search countries...">
+    </div>
+    <div id="loadingSpinner">Loading countries...</div>
+    <div id="countriesGrid"></div>
+    <div id="noResults" style="display:none;">No countries found.</div>
+  </section>
+
+  <section id="countryDetailSection" style="display:none;">
+    <button id="backButton">← Back</button>
+    <div id="flagHeader">
+      <h2 id="countryName"></h2>
+      <p id="officialName"></p>
+      <p>Capital: <span id="capital"></span></p>
+      <p>Population: <span id="population"></span></p>
+      <p>Currency: <span id="currency"></span></p>
+    </div>
+
+    <section>
+      <div id="wikiLoading">Loading Wikipedia...</div>
+      <div id="wikiContent" style="display:none;"></div>
+      <div id="wikiError" style="display:none;">Unable to load Wikipedia info.</div>
+    </section>
+
+    <div id="converterContent"></div>
+    </section>
+</main>
+
+<footer>
+  <p>&copy; 2026 Traveler's Guide. Created By Nino Kurtanidze.</p>
+</footer>
+
+<script src="js/darkLight.js"></script>
+<script src="js/fixedHeader.js"></script>
+<script src="js/burger.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>

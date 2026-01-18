@@ -1,0 +1,362 @@
+#header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 72px;
+    padding: 24px;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background-color: var(--color-background);
+}
+
+.logo {
+    font-size: clamp(var(--font-lg), 4vw, var(--font-2xl));
+    color: var(--color-primary);
+    font-weight: bold;
+}
+
+.nav-link {
+    font-size: clamp(var(--font-md), 2.2vw, var(--font-lg));
+    color: var(--color-text);
+    transition: transform 0.2s, color 0.2s;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+    color: var(--color-primary);
+}
+
+#navMenu ul{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+#burgerMenu {
+    display: none;
+    background: none;
+    cursor: pointer;
+    padding: 8px;
+}
+
+#mode-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Main Content */
+
+/* Country List Section */
+#countryListSection {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    padding: 24px 0;
+}
+
+.search-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 16px 0;
+}
+
+#searchInput {
+    height: 40px;
+    width: 100%;
+    max-width: 350px;
+    padding: 12px;
+    border-radius: 12px;
+    font-size: var(--font-sm);
+    transition: all 0.3s ease;
+    background-color: inherit;
+    color: var(--color-text);
+    box-shadow: 0 4px 12px var(--color-card-shadow);
+    border: none;
+}
+
+#searchInput:focus {
+    outline: none;
+    border-color: var(--color-primary);
+}
+
+/* Countries Grid */
+#countriesGrid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.country-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 220px;
+    border-radius: 16px;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 4px 12px var(--color-card-shadow);
+    margin: 10px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    animation: float 3s ease-in-out infinite;
+}
+
+.country-item:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px var(--color-card-shadow);
+}
+
+.country-flag {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.country-item-info {
+    padding: 12px 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 8px;
+    
+}
+
+.country-item-info h2 {
+    font-size: var(--font-lg);
+    color: var(--color-primary);
+}
+
+.country-item-info p {
+    font-size: var(--font-sm);
+    color: var(--color-text);
+    margin: 0;
+}
+
+.country-item-info p:last-child {
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+/* Country Detail Section */
+#countryDetailSection {
+    padding: 48px;
+}
+
+/* Flag Header */
+#flagHeader {
+    text-align: center;
+}
+
+#flagHeader h2 {
+   color: var(--color-primary);
+}
+
+#flagHeader p {
+   display: none;
+}
+
+#flagHeader img {
+    width: 100%;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px var(--color-card-shadow);
+}
+
+/* Wikipedia Content */
+#wikiContent,
+#wikiLoading,
+#wikiError {
+    max-width: 700px;
+    margin: 24px auto;
+    text-align: justify;
+    line-height: 1.6;
+    color: var(--color-text);
+}
+
+#wikiContent img {
+    width: 100%;
+    max-width: 400px;
+    display: block;
+    margin: 0 auto 16px;
+    border-radius: 16px;
+}
+
+/* Converter Content */
+#converterContent {
+    width: 100%;
+    max-width: 800px;
+    padding: 24px;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px var(--color-card-shadow);
+    margin: 0 auto;
+    background-color: var(--color-background);
+}
+
+#converterContent h2{
+    color: var(--color-text);
+}
+
+.converter-row {
+    display: flex;
+    gap: 16px;
+    margin: 8px 0;
+    background-color: var(--color-background);
+}
+
+.converter-row input,
+.converter-row select {
+    flex: 1;
+    padding: 16px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    font-size: var(--font-sm);
+    font-weight: 500;
+}
+
+/* Conversion Result */
+#conversionResult {
+    font-weight: bold;
+    text-align: center;
+    color: var(--color-primary);
+}
+
+/* About & Contact Pages */
+.about-page,
+.contact-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    row-gap: 32px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.about-page h1,
+.contact-page h1 {
+    font-size: var(--font-2xl);
+    color: var(--color-primary);
+    text-align: center;
+}
+
+.about-page p,
+.contact-page p {
+  line-height: 1.6;
+  font-size: var(--font-xl);
+  color: var(--color-text);
+}
+
+/* Features Section */
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 32px;
+}
+
+.feature-card {
+    flex: 1 1 250px;
+    max-width: 300px;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px var(--color-card-shadow);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.feature-card h2 {
+    font-size: var(--font-lg);
+    color: var(--color-primary);
+    margin-bottom: 8px;
+}
+
+.feature-card p {
+    font-size: var(--font-md);
+}
+
+/* Contact Form */
+.contact-form {
+    max-width: 500px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: var(--font-sm);
+}
+
+.contact-form button {
+    padding: 12px;
+    font-size: var(--font-md);
+    background-color: var(--color-primary);
+    color: #fff;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+footer p{
+    text-align: center;
+    color: var(--color-primary);
+    margin-bottom: 32px;
+}
+
+/* Responsive */
+@media (max-width: 420px) {
+    #burgerMenu {
+        font-size: var(--font-lg);
+        color: var(--color-primary);
+        background: none;
+        border: none;
+        cursor: pointer;
+        display: block;
+    }
+
+    #navMenu{
+        display: none;
+        position: absolute;
+        top: 72px;
+        right: 24px;
+        background: var(--color-background);
+        padding: 16px;
+        border-radius: 12px;
+    }
+
+    #navMenu.active {
+        display: flex;
+    }
+
+    #navMenu ul{
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        align-items: center;
+    }
+}
+
+

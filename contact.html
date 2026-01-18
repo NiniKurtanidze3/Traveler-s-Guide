@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - Traveler's Guide</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/reset.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header id="header">
+  <a class="logo" href="./index.html">🌍 Traveler's Guide</a>
+  <nav id="navMenu">
+    <ul>
+        <li><a href="./index.html" class="nav-link">Home</a></li>
+        <li><a href="./about.html" class="nav-link">About</a></li>
+        <li><a href="./contact.html" class="nav-link">Contact</a></li>
+        <li><button id="mode-toggle" aria-label="Toggle Dark/Light Mode"><span id="icon">🌞</span></button></li>
+    </ul>
+  </nav>
+  <button id="burgerMenu">☰</button>
+</header>
+
+<main>
+  <section class="contact-page">
+    <h1>Contact Us</h1>
+    <p>Have questions or feedback? We'd love to hear from you!</p>
+    <form class="contact-form">
+      <input type="text" name="name" placeholder="Your Name" aria-label="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" aria-label="Your Email" required>
+      <input  type="text" name="subject" placeholder="Subject" aria-label="Subject" required>
+      <textarea name="message"  placeholder="Message" rows="5"  aria-label="Message"required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2026 Traveler's Guide. Created By Nino Kurtanidze.</p>
+</footer>
+
+<script src="js/darkLight.js"></script>
+<script src="js/burger.js"></script>
+<script src="js/fixedHeader.js"></script>
+
+</body>
+</html>
